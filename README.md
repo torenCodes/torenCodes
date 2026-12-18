@@ -2,9 +2,9 @@
 
 **From the graphics pipeline to the data pipeline.**
 
-I spent twenty years building the visual and technical pipelines behind AAA video games,
-helping ship six award-winning titles including Forza Motorsport, The Elder Scrolls Online,
-and Star Wars: The Old Republic. Now I'm applying the same discipline to data analysis. The
+I built the visual and technical pipelines behind AAA video games and helped ship six
+award-winning titles including Forza Motorsport, The Elder Scrolls Online, and Star Wars:
+The Old Republic. Now I'm applying the same discipline to data analysis. The
 through-line hasn't changed: build the system that turns messy input into something a
 decision-maker can act on.
 
@@ -38,7 +38,7 @@ Every query notes the result it should return, so the work can be checked.
 
 ### Currently
 
-Completing DataCamp's Associate Data Analyst certification, and looking for an
+Recently completed DataCamp's Associate Data Analyst career track, and looking for an
 entry-level, remote data analyst role.
 
 **Python · SQL · Power BI · Tableau · pandas · polars · GitHub Actions**
